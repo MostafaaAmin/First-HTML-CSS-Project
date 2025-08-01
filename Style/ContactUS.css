@@ -1,0 +1,49 @@
+.contact-container {
+    padding: 80px 20%;
+    background-color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-form {
+    width: 100%;
+    max-width: 600px;
+    float: left;
+}
+
+.contact-form h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    font-size: 14px;
+    padding: 12px;
+    margin: 10px 0 5px;
+    border: none;
+    border-bottom: 1px solid black
+}
+
+.contact-form button {
+    width: 25%;
+    padding: 10px;
+    background-color: #ff6b00;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.contact-form button:hover {
+    background-color: #ff6b00;
+}
+
+.contact-image {
+    position: absolute;
+    right: -6%;
+    width: 23%;
+}

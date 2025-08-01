@@ -1,0 +1,114 @@
+       .headd {
+           padding: 100px 6%;
+           background-color: #fff;
+           margin-bottom: 50px;
+           overflow: hidden;
+       }
+
+       .headd-content {
+           padding-left: 100px;
+           width: 50%;
+           float: left;
+       }
+
+       .headd-image {
+           padding-left: 100px;
+           width: 40%;
+           height: 400px;
+           display: flex;
+           align-items: center;
+           justify-content: center;
+       }
+
+       .headd-image img {
+           width: 100%;
+           height: auto;
+       }
+
+       .headd h1 {
+           font-size: 2.5em;
+           text-align: left;
+           margin-bottom: 20px;
+           color: black;
+       }
+
+       .headd p {
+           color: gray;
+           line-height: 1.6;
+           margin-bottom: 30px;
+       }
+
+
+       .buttonss a {
+           padding: 12px 25px;
+           text-decoration: none;
+           font-weight: bold;
+           float: left;
+           margin-right: 15px;
+       }
+
+       .buttonss .shop-now {
+           background-color: #ff8c00;
+           color: white;
+       }
+
+       .buttonss .contact-us {
+           background-color: black;
+           color: white;
+       }
+
+       .buttonss a:hover {
+           transform: translateY(-3px);
+       }
+
+
+
+       .tasty-container {
+           position: relative;
+           display: inline-block;
+       }
+
+       .tasty-container img {
+           width: 100%;
+           display: block;
+       }
+
+       .tasty-text {
+           position: absolute;
+           top: 50%;
+           left: 50%;
+           transform: translate(-50%, -50%);
+           color: white;
+           font-size: 24px;
+           font-weight: bold;
+           text-align: center;
+           padding: 10px;
+           border-radius: 5px;
+       }
+
+
+       .testimonial {
+           text-align: center;
+           padding: 80px 5%;
+           background-color: #fff;
+           margin-bottom: 50px;
+       }
+
+       .testimonial h2 {
+           font-size: 2em;
+           margin-bottom: 20px;
+           color: #333;
+       }
+
+       .testimonial p {
+           max-width: 700px;
+           margin: 0 auto 40px;
+           color: gray;
+           line-height: 1.6;
+       }
+
+       .testimonial-box img {
+           width: 20%;
+           height: 100%;
+           object-fit: cover;
+       }
